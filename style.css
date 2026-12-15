@@ -1,0 +1,617 @@
+
+/* =========================
+   TOKYO AFTER DARK
+   Main Stylesheet
+========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+
+:root {
+    --background: #090b10;
+    --surface: #10141d;
+    --surface-light: #171c27;
+    --text: #f2f2f2;
+    --muted: #9ba3b2;
+    --red: #ff304f;
+    --cyan: #45e8ef;
+    --border: rgba(255, 255, 255, 0.12);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--background);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.7;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+}
+
+section {
+    scroll-margin-top: 90px;
+}
+
+/* =========================
+   HEADER / HERO
+========================= */
+
+header {
+    min-height: 650px;
+    position: relative;
+    overflow: hidden;
+    padding: 28px 8%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background:
+        linear-gradient(90deg, rgba(9, 11, 16, 0.96), rgba(9, 11, 16, 0.55)),
+        linear-gradient(rgba(9, 11, 16, 0.15), rgba(9, 11, 16, 0.75)),
+        url("https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=2000&q=85");
+    background-size: cover;
+    background-position: center;
+    border-bottom: 1px solid var(--border);
+}
+
+.header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.logo-symbol {
+    color: var(--red);
+    font-size: 30px;
+}
+
+.header-location {
+    color: var(--muted);
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.hero-content {
+    max-width: 760px;
+    margin: 90px 0 70px;
+}
+
+.eyebrow,
+.small-label {
+    color: var(--red);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.hero-content h1 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(55px, 9vw, 110px);
+    line-height: 0.95;
+    letter-spacing: -6px;
+    margin: 22px 0;
+}
+
+.accent {
+    color: var(--red);
+}
+
+.hero-description {
+    color: #c0c5cf;
+    max-width: 500px;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.hero-button {
+    display: inline-block;
+    padding: 13px 25px;
+    background: var(--red);
+    color: white;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: 0.3s ease;
+}
+
+.hero-button:hover {
+    background: white;
+    color: var(--background);
+    transform: translateY(-3px);
+}
+
+.hero-index {
+    color: var(--muted);
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    min-height: 70px;
+    padding: 0 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(9, 11, 16, 0.95);
+    backdrop-filter: blur(15px);
+    border-bottom: 1px solid var(--border);
+}
+
+.nav-brand {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.nav-brand span {
+    color: var(--red);
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    list-style: none;
+}
+
+nav ul a {
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav ul a:hover {
+    color: var(--red);
+}
+
+.nav-status {
+    color: var(--cyan);
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+/* =========================
+   GENERAL SECTION STYLES
+========================= */
+
+main {
+    width: 100%;
+}
+
+#home,
+#about,
+#gallery,
+#contact {
+    padding: 110px 8%;
+    border-bottom: 1px solid var(--border);
+}
+
+.section-heading {
+    margin-bottom: 45px;
+}
+
+.section-heading h2 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: clamp(38px, 5vw, 60px);
+    line-height: 1.1;
+    letter-spacing: -2px;
+    margin-top: 12px;
+}
+
+.section-description {
+    max-width: 550px;
+    color: var(--muted);
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+/* =========================
+   HOME SECTION
+========================= */
+
+.home-content {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.home-image {
+    position: relative;
+    overflow: hidden;
+    background: var(--surface);
+}
+
+.home-image img {
+    height: 430px;
+    transition: transform 0.6s ease;
+}
+
+.home-image:hover img {
+    transform: scale(1.04);
+}
+
+.home-image figcaption {
+    padding: 13px 18px;
+    color: var(--muted);
+    font-size: 11px;
+    letter-spacing: 1px;
+    border: 1px solid var(--border);
+}
+
+.welcome-text h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 32px;
+    line-height: 1.2;
+    margin: 15px 0 20px;
+}
+
+.welcome-text p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.text-link {
+    display: inline-block;
+    color: var(--red);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-top: 10px;
+    transition: 0.3s;
+}
+
+.text-link:hover {
+    color: var(--cyan);
+    transform: translateX(5px);
+}
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+#about {
+    background: #0c0f16;
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 100px 1fr;
+    gap: 30px;
+    padding: 35px 0;
+    border-top: 1px solid var(--border);
+}
+
+.about-number {
+    color: var(--red);
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.about-text h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.about-text p {
+    max-width: 750px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+/* =========================
+   GALLERY SECTION
+========================= */
+
+.gallery-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    background: var(--surface);
+    border: 1px solid var(--border);
+}
+
+.gallery-item img {
+    height: 280px;
+    transition: transform 0.5s ease, filter 0.5s ease;
+    filter: brightness(0.8);
+}
+
+.gallery-item:hover img {
+    transform: scale(1.08);
+    filter: brightness(1);
+}
+
+.gallery-item figcaption {
+    display: flex;
+    flex-direction: column;
+    padding: 17px 18px;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.gallery-item figcaption span {
+    color: var(--text);
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 3px;
+}
+
+/* =========================
+   CONTACT SECTION
+========================= */
+
+#contact {
+    background: #0c0f16;
+}
+
+.contact-content {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    gap: 70px;
+}
+
+.contact-info h3 {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 30px;
+    margin: 15px 0;
+}
+
+.contact-info p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.contact-note {
+    margin-top: 25px;
+    padding-left: 18px;
+    border-left: 2px solid var(--red);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+form label {
+    color: var(--muted);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    margin-top: 7px;
+    padding: 14px 16px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    outline: none;
+    color: white;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    transition: border 0.3s;
+}
+
+form input:focus,
+form textarea:focus {
+    border-color: var(--red);
+}
+
+form textarea {
+    min-height: 140px;
+    resize: vertical;
+}
+
+.form-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.form-buttons button {
+    padding: 13px 25px;
+    border: 1px solid var(--red);
+    background: var(--red);
+    color: white;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.form-buttons button[type="reset"] {
+    background: transparent;
+    border-color: var(--border);
+    color: var(--muted);
+}
+
+.form-buttons button:hover {
+    background: white;
+    color: var(--background);
+    border-color: white;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    padding: 45px 8% 25px;
+    background: #07090e;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 35px;
+    border-bottom: 1px solid var(--border);
+}
+
+.footer-logo {
+    font-family: 'Space Grotesk', sans-serif;
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.footer-logo span {
+    color: var(--red);
+}
+
+.back-to-top {
+    color: var(--red);
+    font-size: 12px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.back-to-top:hover {
+    color: var(--cyan);
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding-top: 22px;
+    color: var(--muted);
+    font-size: 11px;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 900px) {
+    .home-content,
+    .contact-content {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .gallery-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .nav-status {
+        display: none;
+    }
+
+    nav ul {
+        gap: 20px;
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        min-height: 580px;
+        padding: 22px 6%;
+    }
+
+    .header-location {
+        font-size: 9px;
+        letter-spacing: 1px;
+    }
+
+    .hero-content h1 {
+        font-size: 58px;
+        letter-spacing: -3px;
+    }
+
+    nav {
+        padding: 15px 6%;
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    nav ul {
+        gap: 17px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav ul a {
+        font-size: 11px;
+    }
+
+    #home,
+    #about,
+    #gallery,
+    #contact {
+        padding: 75px 6%;
+    }
+
+    .home-image img {
+        height: 280px;
+    }
+
+    .about-content {
+        grid-template-columns: 45px 1fr;
+        gap: 15px;
+    }
+
+    .about-number {
+        font-size: 22px;
+    }
+
+    .about-text h3 {
+        font-size: 21px;
+    }
+
+    .gallery-container {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-item img {
+        height: 260px;
+    }
+
+    .footer-top,
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
