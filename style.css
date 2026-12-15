@@ -1,9 +1,4 @@
 
-/* =========================
-   TOKYO AFTER DARK
-   Main Stylesheet
-========================= */
-
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
 
 :root {
@@ -45,10 +40,6 @@ img {
 section {
     scroll-margin-top: 90px;
 }
-
-/* =========================
-   HEADER / HERO
-========================= */
 
 header {
     min-height: 650px;
@@ -151,10 +142,6 @@ header {
     letter-spacing: 3px;
 }
 
-/* =========================
-   NAVIGATION
-========================= */
-
 nav {
     position: sticky;
     top: 0;
@@ -203,10 +190,6 @@ nav ul a:hover {
     letter-spacing: 2px;
 }
 
-/* =========================
-   GENERAL SECTION STYLES
-========================= */
-
 main {
     width: 100%;
 }
@@ -237,10 +220,6 @@ main {
     margin-top: 15px;
     font-size: 14px;
 }
-
-/* =========================
-   HOME SECTION
-========================= */
 
 .home-content {
     display: grid;
@@ -300,10 +279,6 @@ main {
     transform: translateX(5px);
 }
 
-/* =========================
-   ABOUT SECTION
-========================= */
-
 #about {
     background: #0c0f16;
 }
@@ -334,10 +309,6 @@ main {
     color: var(--muted);
     font-size: 14px;
 }
-
-/* =========================
-   GALLERY SECTION
-========================= */
 
 .gallery-container {
     display: grid;
@@ -378,10 +349,6 @@ main {
     font-weight: 700;
     margin-bottom: 3px;
 }
-
-/* =========================
-   CONTACT SECTION
-========================= */
 
 #contact {
     background: #0c0f16;
@@ -474,10 +441,6 @@ form textarea {
     border-color: white;
 }
 
-/* =========================
-   FOOTER
-========================= */
-
 footer {
     padding: 45px 8% 25px;
     background: #07090e;
@@ -520,10 +483,6 @@ footer {
     color: var(--muted);
     font-size: 11px;
 }
-
-/* =========================
-   RESPONSIVE DESIGN
-========================= */
 
 @media (max-width: 900px) {
     .home-content,
